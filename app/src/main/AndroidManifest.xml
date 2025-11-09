@@ -11,8 +11,20 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.PracticalTest01">
+        <service
+            android:name=".PracticalTest01Service"
+            android:enabled="true"
+            android:exported="false">
+
+        </service>
+
         <activity
-            android:name=".MainActivity"
+            android:name=".PracticalTest01SecondaryActivity"
+            android:exported="false">
+
+        </activity>
+        <activity
+            android:name=".PracticalTest01"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
